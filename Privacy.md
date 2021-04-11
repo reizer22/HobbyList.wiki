@@ -6,7 +6,8 @@ What information does HobbyList obtain and how is it used?
 
 User Provided Information
 
-• Account information - Creating an account allows you to use the functions of saving tables, the ability to share with other users of the application, create personal workspaces. • Access to photo library - To be able to set a personalized icon for tables.
+• Account information - Creating an account allows you to use the functions of saving tables, the ability to share with other users of the application, create personal workspaces. 
+• Access to photo library - To be able to set a personalized icon for tables.
 
 We may also use the information you provided us to contact you from time to time to provide you with important information, required notices and marketing promotions. Failure to provide certain Personal Data may make it impossible for this Application to provide its services.
 
